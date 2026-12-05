@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">PlayPulse</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_history">Trends</string>
+    <string name="nav_limits">Limits</string>
+
+    <!-- Usage Access & Permissions -->
+    <string name="perm_usage_title">Enable Game Time Detection</string>
+    <string name="perm_usage_desc">Allow Usage Access so PlayPulse can automatically detect when you play games and measure each play period.</string>
+    <string name="perm_usage_action">Grant Usage Access</string>
+    <string name="perm_notif_title">Allow Limit Warning Alerts</string>
+    <string name="perm_notif_desc">Enable notifications so PlayPulse can warn you immediately if you exceed your daily gaming limit.</string>
+    <string name="perm_notif_action">Enable Alerts</string>
+
+    <!-- Status & Warnings -->
+    <string name="status_within_limit">Within Daily Limit</string>
+    <string name="status_approaching_limit">Approaching Daily Limit</string>
+    <string name="status_exceeded_limit">Daily Gaming Limit Exceeded</string>
+    <string name="warning_dialog_title">Daily Gaming Limit Exceeded</string>
+    <string name="warning_dialog_ack">I\'ll Take a Break</string>
+    <string name="warning_dialog_adjust">Adjust Limit</string>
+    <string name="warning_approaching_desc">You have used %1$d%% of your daily gaming limit. %2$s remaining today.</string>
+    <string name="warning_exceeded_desc">You have played %1$s beyond your self-set %2$s daily limit. Consider wrapping up your current match and resting your eyes.</string>
+
+    <!-- Live Session Timer -->
+    <string name="session_start">Start Live Timer</string>
+    <string name="session_stop">Stop &amp; Save</string>
+    <string name="session_log_manual">Log Past Session</string>
+    <string name="session_active_label">Active Gaming Session</string>
+    <string name="break_timer_title">Eye-Rest Break</string>
+    <string name="break_timer_start">Start 10m Break</string>
+    <string name="break_timer_stop">End Break</string>
+
+    <!-- Time Periods -->
+    <string name="periods_section_title">Today\'s Gaming Time Periods</string>
+    <string name="periods_empty_title">No gaming sessions recorded today</string>
+    <string name="periods_empty_desc">Play a tracked game on your device or start the live session timer above to record your play periods.</string>
+    <string name="source_auto">Auto</string>
+    <string name="source_manual">Timer</string>
+
+    <!-- Breakdown -->
+    <string name="breakdown_section_title">Time by Game</string>
+
+    <!-- History / Trends -->
+    <string name="trends_title">7-Day Gaming Activity</string>
+    <string name="trends_limit_line">Daily Limit (%1$s)</string>
+    <string name="trends_avg_label">7-Day Avg</string>
+    <string name="trends_streak_label">Within Limit</string>
+    <string name="trends_peak_label">Peak Day</string>
+    <string name="trends_selected_day_periods">Play Periods on %1$s</string>
+
+    <!-- Limits & Apps -->
+    <string name="limits_daily_title">Self-Set Daily Gaming Limit</string>
+    <string name="limits_warning_threshold_title">Early Warning Threshold</string>
+    <string name="limits_bg_guard_title">Background Limit Guard</string>
+    <string name="limits_bg_guard_desc">Actively watches game usage in the background and sends a heads-up warning notification when you exceed your limit.</string>
+    <string name="limits_vibrate_title">Haptic Warning Pulse</string>
+    <string name="limits_vibrate_desc">Trigger a gentle vibration alert along with the limit exceeded warning.</string>
+    <string name="limits_popup_title">In-App Warning Prompt</string>
+    <string name="limits_popup_desc">Show a prominent warning dialog when opening PlayPulse after exceeding your daily limit.</string>
+    <string name="limits_test_warning">Preview Limit Exceeded Warning</string>
+    <string name="limits_tracked_apps_title">Tracked Games &amp; Apps</string>
+    <string name="limits_tracked_apps_desc">Android games are detected automatically. Toggle any app below to include or exclude it from your daily gaming timer.</string>
+    <string name="limits_search_apps">Search installed apps…</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_warning_name">Daily Limit Warnings</string>
+    <string name="notif_channel_warning_desc">Alerts when approaching or exceeding your self-set daily gaming limit.</string>
+    <string name="notif_channel_monitor_name">Background Game Monitor</string>
+    <string name="notif_channel_monitor_desc">Keeps active game time limit protection running.</string>
+</resources>

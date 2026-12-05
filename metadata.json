@@ -1,0 +1,6 @@
+{
+  "name": "PlayPulse",
+  "description": "Track daily gaming time periods and receive warnings when exceeding your self-set daily limit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
